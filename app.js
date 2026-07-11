@@ -6,7 +6,7 @@ let port = 9000;
 app.use(cors());
 
 app.get('/ping', (req,res) =>{
-    res.send('Hello World');
+    res.send('Hello GLS!');
 });
 
 app.listen(port, () =>{
